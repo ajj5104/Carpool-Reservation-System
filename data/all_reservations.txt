@@ -1,0 +1,42 @@
+Purple Pickup:
+	Driver: Pat Cooper
+	Front Seat: Available
+Green Pickup:
+	Driver: Jane Cox
+	Front Seat: Available
+Black Pickup:
+	Driver: Tim Taylor
+	Front Seat: Available
+Red Compact:
+	Driver: Ben Butler
+	Front Seat: Available
+	Back Left Seat: Available
+	Back Right Seat: Available
+Blue Compact:
+	Driver: Art Campbell
+	Front Seat: Available
+	Back Left Seat: Available
+	Back Right Seat: Available
+Yellow Compact:
+	Driver: Ann Edwards
+	Front Seat: Available
+	Back Left Seat: Available
+	Back Right Seat: Available
+Blue Sedan:
+	Driver: Grace Wan
+	Front Seat: Available
+	Back Left Seat: Available
+	Back Mid Seat: Available
+	Back Right Seat: Available
+Black Sedan:
+	Driver: Larry Adams
+	Front Seat: Available
+	Back Left Seat: Available
+	Back Mid Seat: Available
+	Back Right Seat: Available
+Green Sedan:
+	Driver: Jess Quirk
+	Front Seat: Ron Jones
+	Back Left Seat: Adam Jenkins
+	Back Mid Seat: Pam Allen
+	Back Right Seat: Available
